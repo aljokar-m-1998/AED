@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aljokar-m-1998.github.io/AED/sitemap.xml
