@@ -2,8 +2,8 @@
 
 ## كيف تحصل على المساعدة
 
-- **البريد الإلكتروني:** `SUPPORT_EMAIL_TBD`
 - **بلاغات الأخطاء وطلبات المزايا:** افتح بلاغًا من [قسم المشاكل](../../issues) في هذا المستودع، وسيصلك قالب جاهز يرشدك لما نكتبه.
+- **البريد الإلكتروني:** aljokar.m.1998@gmail.com
 - **سياسة الخصوصية:** [https://m-hv1-aed.hf.space/privacy](https://m-hv1-aed.hf.space/privacy)
 
 قبل أن تراسلنا، جرّب البحث في الأسئلة الشائعة أدناه — أغلب الاستفسارات مجاب عنها هناك.
@@ -32,7 +32,7 @@
 
 ### كيف تُفعَّل مستويات VIP؟
 
-عملات ÆD مجانية وتُكتسب بالتعلّم، ولا يمكن بها شراء VIP أبدًا. مستويات VIP (I البرونزي، II الذهبي، III البلاتيني) تُفعَّل عبر القنوات الرسمية فقط. إذا كان لديك تفعيل رسمي ولم يظهر في حسابك، راسلنا على `SUPPORT_EMAIL_TBD` من نفس البريد المرتبط بحسابك في التطبيق.
+عملات ÆD مجانية وتُكتسب بالتعلّم، ولا يمكن بها شراء VIP أبدًا. مستويات VIP (I البرونزي، II الذهبي، III البلاتيني) تُفعَّل عبر القنوات الرسمية فقط. إذا كان لديك تفعيل رسمي ولم يظهر في حسابك، افتح بلاغًا من [قسم المشاكل](../../issues) واذكر البريد المرتبط بحسابك في التطبيق — من غير أي كلمات مرور.
 
 ### التحديث لا يُثبَّت فوق النسخة الحالية، أو تظهر رسالة عن تعارض التوقيع
 
@@ -65,8 +65,8 @@
 
 ## How to get help
 
-- **Email:** `SUPPORT_EMAIL_TBD`
 - **Bug reports and feature requests:** open a report in this repository's [Issues](../../issues); a template will guide you.
+- **Email:** aljokar.m.1998@gmail.com
 - **Privacy policy:** [https://m-hv1-aed.hf.space/privacy](https://m-hv1-aed.hf.space/privacy)
 
 Please check the FAQ below first — most questions are answered there.
@@ -95,7 +95,7 @@ In the app: **Settings → Language & Account → Danger Zone → Delete Account
 
 ### How is VIP activated?
 
-ÆD coins are free, earned through learning, and can never buy VIP. VIP tiers (I Bronze, II Gold, III Platinum) are activated only through official channels. If you have an official activation that isn't showing on your account, email `SUPPORT_EMAIL_TBD` from the same address linked to your in-app account.
+ÆD coins are free, earned through learning, and can never buy VIP. VIP tiers (I Bronze, II Gold, III Platinum) are activated only through official channels. If you have an official activation that isn't showing on your account, open a report in [Issues](../../issues) and mention the email linked to your in-app account — never send passwords.
 
 ### The update won't install over my current version, or I see a signature mismatch
 

@@ -75,7 +75,7 @@
 
 ## الدعم والخصوصية
 
-- **الدعم:** راجع [صفحة الدعم](SUPPORT.md) أو راسلنا على `SUPPORT_EMAIL_TBD`، ويمكنك فتح بلاغ من [قسم المشاكل](../../issues).
+- **الدعم:** راجع [صفحة الدعم](SUPPORT.md)، أو افتح بلاغًا من [قسم المشاكل](../../issues)، أو راسلنا على aljokar.m.1998@gmail.com.
 - **سياسة الخصوصية:** [https://m-hv1-aed.hf.space/privacy](https://m-hv1-aed.hf.space/privacy)
 
 ## أسئلة شائعة
@@ -177,7 +177,7 @@ Real screens from the current release (shown with the English interface; the app
 
 ## Support and privacy
 
-- **Support:** see the [Support page](SUPPORT.md), email `SUPPORT_EMAIL_TBD`, or open a report in [Issues](../../issues).
+- **Support:** see the [Support page](SUPPORT.md), open a report in [Issues](../../issues), or email aljokar.m.1998@gmail.com.
 - **Privacy policy:** [https://m-hv1-aed.hf.space/privacy](https://m-hv1-aed.hf.space/privacy)
 
 ## FAQ

@@ -113,5 +113,5 @@ General specs: portrait phone screenshots at native device resolution, no added 
 
 ## روابط الصفحة — Listing links
 
-- الدعم — Support: `SUPPORT_EMAIL_TBD` + رابط هذا المستودع
+- الدعم — Support: aljokar.m.1998@gmail.com + رابط هذا المستودع
 - سياسة الخصوصية — Privacy policy: https://m-hv1-aed.hf.space/privacy
